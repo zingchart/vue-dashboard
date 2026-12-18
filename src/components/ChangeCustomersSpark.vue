@@ -91,7 +91,7 @@
     return config;
   });
 
-  let currentValue = ref(props.values[props.values.length-1]);
+  let currentValue = ref(customerChange.value[customerChange.value.length - 1]);
 
   function changeValue(e) {
     currentValue.value = e.items[0].value;
