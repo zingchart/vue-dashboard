@@ -10,9 +10,9 @@
   "dependencies": {
     "@popperjs/core": "2.11.8",
     "v-calendar": "3.0.3",
-    "vue": "3.3.2",
+    "vue": "3.5.48",
     "zingchart": "^2.9.2",
-    "zingchart-vue": "^3.0.0",
+    "zingchart-vue": "^3.0.2",
     "zinggrid": "^1.2.2"
   },
   "devDependencies": {
